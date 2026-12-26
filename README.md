@@ -18,9 +18,8 @@ Here are some ideas to get you started:
 Co-founder and CEO [muredata..com](https://muredata.com). Former manager @Microsoft. [Fabric CLI](https://aka.ms/fabric-cli) creator. Data systems. CS PhD
 
 **Did you know?**
-- 🎓 I got a PhD and these are [my papers](https://dblp.org/pid/131/3507.html)
+- 🎓 I got a PhD in Computer Science
 - 🟢 I build things and help others do the same. Last tool built: Fabric CLI
 - 🚴 Cycling, tennis and hiking keep my body and mind balanced
 - 📖 Reading makes me think while keeping me curious
 - 🐦 [I don´t tweet much](https://twitter.com/murggu)
-- 📝 [I occasionally write on my blog](https://medium.com/murggu)
